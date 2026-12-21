@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ink">#14121A</color>
+    <color name="surface">#1D1A26</color>
+    <color name="chip">#26222F</color>
+    <color name="line">#3A3547</color>
+    <color name="coral">#FF7A59</color>
+    <color name="text">#F4F1EA</color>
+    <color name="muted">#B9B3C4</color>
+</resources>
